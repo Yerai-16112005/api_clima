@@ -1,0 +1,1346 @@
+[
+  {
+    "id": 1,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T00:00",
+    "temperatura": 6.9,
+    "humedad": 70,
+    "viento": 8.4
+  },
+  {
+    "id": 2,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T01:00",
+    "temperatura": 7.0,
+    "humedad": 72,
+    "viento": 8.0
+  },
+  {
+    "id": 3,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T02:00",
+    "temperatura": 6.6,
+    "humedad": 75,
+    "viento": 7.7
+  },
+  {
+    "id": 4,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T03:00",
+    "temperatura": 6.3,
+    "humedad": 76,
+    "viento": 6.8
+  },
+  {
+    "id": 5,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T04:00",
+    "temperatura": 5.5,
+    "humedad": 79,
+    "viento": 5.0
+  },
+  {
+    "id": 6,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T05:00",
+    "temperatura": 4.9,
+    "humedad": 81,
+    "viento": 3.3
+  },
+  {
+    "id": 7,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T06:00",
+    "temperatura": 4.4,
+    "humedad": 83,
+    "viento": 1.5
+  },
+  {
+    "id": 8,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T07:00",
+    "temperatura": 3.6,
+    "humedad": 86,
+    "viento": 1.5
+  },
+  {
+    "id": 9,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T08:00",
+    "temperatura": 2.9,
+    "humedad": 89,
+    "viento": 2.2
+  },
+  {
+    "id": 10,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T09:00",
+    "temperatura": 2.3,
+    "humedad": 92,
+    "viento": 2.4
+  },
+  {
+    "id": 11,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T10:00",
+    "temperatura": 3.6,
+    "humedad": 88,
+    "viento": 0.8
+  },
+  {
+    "id": 12,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T11:00",
+    "temperatura": 6.4,
+    "humedad": 74,
+    "viento": 0.8
+  },
+  {
+    "id": 13,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T12:00",
+    "temperatura": 8.3,
+    "humedad": 63,
+    "viento": 1.8
+  },
+  {
+    "id": 14,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T13:00",
+    "temperatura": 9.7,
+    "humedad": 57,
+    "viento": 3.6
+  },
+  {
+    "id": 15,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T14:00",
+    "temperatura": 10.6,
+    "humedad": 52,
+    "viento": 3.0
+  },
+  {
+    "id": 16,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T15:00",
+    "temperatura": 11.2,
+    "humedad": 49,
+    "viento": 1.9
+  },
+  {
+    "id": 17,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T16:00",
+    "temperatura": 11.5,
+    "humedad": 46,
+    "viento": 2.4
+  },
+  {
+    "id": 18,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T17:00",
+    "temperatura": 11.2,
+    "humedad": 48,
+    "viento": 1.9
+  },
+  {
+    "id": 19,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T18:00",
+    "temperatura": 10.4,
+    "humedad": 53,
+    "viento": 1.8
+  },
+  {
+    "id": 20,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T19:00",
+    "temperatura": 9.1,
+    "humedad": 57,
+    "viento": 1.3
+  },
+  {
+    "id": 21,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T20:00",
+    "temperatura": 8.1,
+    "humedad": 63,
+    "viento": 2.8
+  },
+  {
+    "id": 22,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T21:00",
+    "temperatura": 6.8,
+    "humedad": 68,
+    "viento": 2.8
+  },
+  {
+    "id": 23,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T22:00",
+    "temperatura": 5.6,
+    "humedad": 72,
+    "viento": 2.0
+  },
+  {
+    "id": 24,
+    "ciudad": "Madrid",
+    "fecha": "2026-11-26T23:00",
+    "temperatura": 5.2,
+    "humedad": 72,
+    "viento": 0.5
+  },
+  {
+    "id": 25,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T00:00",
+    "temperatura": 11.1,
+    "humedad": 70,
+    "viento": 10.5
+  },
+  {
+    "id": 26,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T01:00",
+    "temperatura": 10.9,
+    "humedad": 72,
+    "viento": 14.1
+  },
+  {
+    "id": 27,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T02:00",
+    "temperatura": 10.8,
+    "humedad": 72,
+    "viento": 15.8
+  },
+  {
+    "id": 28,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T03:00",
+    "temperatura": 10.9,
+    "humedad": 72,
+    "viento": 15.1
+  },
+  {
+    "id": 29,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T04:00",
+    "temperatura": 10.7,
+    "humedad": 73,
+    "viento": 13.8
+  },
+  {
+    "id": 30,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T05:00",
+    "temperatura": 10.6,
+    "humedad": 73,
+    "viento": 13.0
+  },
+  {
+    "id": 31,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T06:00",
+    "temperatura": 10.4,
+    "humedad": 74,
+    "viento": 12.2
+  },
+  {
+    "id": 32,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T07:00",
+    "temperatura": 10.1,
+    "humedad": 74,
+    "viento": 12.0
+  },
+  {
+    "id": 33,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T08:00",
+    "temperatura": 10.0,
+    "humedad": 74,
+    "viento": 12.0
+  },
+  {
+    "id": 34,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T09:00",
+    "temperatura": 10.2,
+    "humedad": 73,
+    "viento": 11.5
+  },
+  {
+    "id": 35,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T10:00",
+    "temperatura": 11.0,
+    "humedad": 67,
+    "viento": 13.1
+  },
+  {
+    "id": 36,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T11:00",
+    "temperatura": 11.8,
+    "humedad": 66,
+    "viento": 14.3
+  },
+  {
+    "id": 37,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T12:00",
+    "temperatura": 13.0,
+    "humedad": 63,
+    "viento": 13.6
+  },
+  {
+    "id": 38,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T13:00",
+    "temperatura": 13.8,
+    "humedad": 58,
+    "viento": 11.9
+  },
+  {
+    "id": 39,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T14:00",
+    "temperatura": 14.1,
+    "humedad": 59,
+    "viento": 12.7
+  },
+  {
+    "id": 40,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T15:00",
+    "temperatura": 14.2,
+    "humedad": 58,
+    "viento": 11.6
+  },
+  {
+    "id": 41,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T16:00",
+    "temperatura": 14.1,
+    "humedad": 59,
+    "viento": 11.0
+  },
+  {
+    "id": 42,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T17:00",
+    "temperatura": 13.9,
+    "humedad": 61,
+    "viento": 8.5
+  },
+  {
+    "id": 43,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T18:00",
+    "temperatura": 13.6,
+    "humedad": 66,
+    "viento": 7.1
+  },
+  {
+    "id": 44,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T19:00",
+    "temperatura": 12.9,
+    "humedad": 68,
+    "viento": 7.9
+  },
+  {
+    "id": 45,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T20:00",
+    "temperatura": 12.4,
+    "humedad": 70,
+    "viento": 6.3
+  },
+  {
+    "id": 46,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T21:00",
+    "temperatura": 11.9,
+    "humedad": 72,
+    "viento": 6.2
+  },
+  {
+    "id": 47,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T22:00",
+    "temperatura": 11.3,
+    "humedad": 74,
+    "viento": 7.3
+  },
+  {
+    "id": 48,
+    "ciudad": "Barcelona",
+    "fecha": "2026-11-26T23:00",
+    "temperatura": 11.0,
+    "humedad": 74,
+    "viento": 8.0
+  },
+  {
+    "id": 49,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T00:00",
+    "temperatura": 10.8,
+    "humedad": 87,
+    "viento": 1.6
+  },
+  {
+    "id": 50,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T01:00",
+    "temperatura": 9.8,
+    "humedad": 92,
+    "viento": 2.3
+  },
+  {
+    "id": 51,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T02:00",
+    "temperatura": 9.0,
+    "humedad": 94,
+    "viento": 2.0
+  },
+  {
+    "id": 52,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T03:00",
+    "temperatura": 8.3,
+    "humedad": 96,
+    "viento": 1.9
+  },
+  {
+    "id": 53,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T04:00",
+    "temperatura": 7.4,
+    "humedad": 100,
+    "viento": 2.2
+  },
+  {
+    "id": 54,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T05:00",
+    "temperatura": 7.1,
+    "humedad": 100,
+    "viento": 2.3
+  },
+  {
+    "id": 55,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T06:00",
+    "temperatura": 6.8,
+    "humedad": 100,
+    "viento": 2.4
+  },
+  {
+    "id": 56,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T07:00",
+    "temperatura": 6.5,
+    "humedad": 100,
+    "viento": 2.6
+  },
+  {
+    "id": 57,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T08:00",
+    "temperatura": 6.2,
+    "humedad": 100,
+    "viento": 2.8
+  },
+  {
+    "id": 58,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T09:00",
+    "temperatura": 6.1,
+    "humedad": 100,
+    "viento": 2.7
+  },
+  {
+    "id": 59,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T10:00",
+    "temperatura": 6.5,
+    "humedad": 100,
+    "viento": 2.3
+  },
+  {
+    "id": 60,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T11:00",
+    "temperatura": 8.9,
+    "humedad": 92,
+    "viento": 1.8
+  },
+  {
+    "id": 61,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T12:00",
+    "temperatura": 12.2,
+    "humedad": 74,
+    "viento": 3.6
+  },
+  {
+    "id": 62,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T13:00",
+    "temperatura": 14.1,
+    "humedad": 63,
+    "viento": 3.6
+  },
+  {
+    "id": 63,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T14:00",
+    "temperatura": 15.3,
+    "humedad": 58,
+    "viento": 5.1
+  },
+  {
+    "id": 64,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T15:00",
+    "temperatura": 15.7,
+    "humedad": 58,
+    "viento": 5.9
+  },
+  {
+    "id": 65,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T16:00",
+    "temperatura": 16.3,
+    "humedad": 56,
+    "viento": 2.5
+  },
+  {
+    "id": 66,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T17:00",
+    "temperatura": 16.2,
+    "humedad": 57,
+    "viento": 4.6
+  },
+  {
+    "id": 67,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T18:00",
+    "temperatura": 15.5,
+    "humedad": 60,
+    "viento": 3.8
+  },
+  {
+    "id": 68,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T19:00",
+    "temperatura": 14.0,
+    "humedad": 68,
+    "viento": 3.6
+  },
+  {
+    "id": 69,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T20:00",
+    "temperatura": 13.0,
+    "humedad": 74,
+    "viento": 3.3
+  },
+  {
+    "id": 70,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T21:00",
+    "temperatura": 12.2,
+    "humedad": 78,
+    "viento": 2.0
+  },
+  {
+    "id": 71,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T22:00",
+    "temperatura": 11.6,
+    "humedad": 80,
+    "viento": 1.9
+  },
+  {
+    "id": 72,
+    "ciudad": "Sevilla",
+    "fecha": "2026-11-26T23:00",
+    "temperatura": 11.0,
+    "humedad": 83,
+    "viento": 0.8
+  },
+  {
+    "id": 73,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T00:00",
+    "temperatura": 11.5,
+    "humedad": 79,
+    "viento": 11.6
+  },
+  {
+    "id": 74,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T01:00",
+    "temperatura": 12.1,
+    "humedad": 88,
+    "viento": 15.8
+  },
+  {
+    "id": 75,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T02:00",
+    "temperatura": 11.3,
+    "humedad": 85,
+    "viento": 11.1
+  },
+  {
+    "id": 76,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T03:00",
+    "temperatura": 11.4,
+    "humedad": 83,
+    "viento": 15.1
+  },
+  {
+    "id": 77,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T04:00",
+    "temperatura": 11.4,
+    "humedad": 81,
+    "viento": 11.4
+  },
+  {
+    "id": 78,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T05:00",
+    "temperatura": 11.5,
+    "humedad": 81,
+    "viento": 12.0
+  },
+  {
+    "id": 79,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T06:00",
+    "temperatura": 11.7,
+    "humedad": 78,
+    "viento": 12.0
+  },
+  {
+    "id": 80,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T07:00",
+    "temperatura": 11.8,
+    "humedad": 75,
+    "viento": 5.2
+  },
+  {
+    "id": 81,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T08:00",
+    "temperatura": 11.5,
+    "humedad": 79,
+    "viento": 8.3
+  },
+  {
+    "id": 82,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T09:00",
+    "temperatura": 12.1,
+    "humedad": 71,
+    "viento": 10.9
+  },
+  {
+    "id": 83,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T10:00",
+    "temperatura": 13.1,
+    "humedad": 67,
+    "viento": 11.8
+  },
+  {
+    "id": 84,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T11:00",
+    "temperatura": 13.5,
+    "humedad": 67,
+    "viento": 12.9
+  },
+  {
+    "id": 85,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T12:00",
+    "temperatura": 14.0,
+    "humedad": 64,
+    "viento": 19.6
+  },
+  {
+    "id": 86,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T13:00",
+    "temperatura": 14.1,
+    "humedad": 64,
+    "viento": 14.0
+  },
+  {
+    "id": 87,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T14:00",
+    "temperatura": 14.6,
+    "humedad": 59,
+    "viento": 10.4
+  },
+  {
+    "id": 88,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T15:00",
+    "temperatura": 14.3,
+    "humedad": 59,
+    "viento": 9.0
+  },
+  {
+    "id": 89,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T16:00",
+    "temperatura": 14.4,
+    "humedad": 60,
+    "viento": 2.2
+  },
+  {
+    "id": 90,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T17:00",
+    "temperatura": 14.0,
+    "humedad": 62,
+    "viento": 3.8
+  },
+  {
+    "id": 91,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T18:00",
+    "temperatura": 13.4,
+    "humedad": 63,
+    "viento": 2.3
+  },
+  {
+    "id": 92,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T19:00",
+    "temperatura": 13.0,
+    "humedad": 66,
+    "viento": 2.1
+  },
+  {
+    "id": 93,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T20:00",
+    "temperatura": 12.3,
+    "humedad": 68,
+    "viento": 2.2
+  },
+  {
+    "id": 94,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T21:00",
+    "temperatura": 12.0,
+    "humedad": 70,
+    "viento": 3.3
+  },
+  {
+    "id": 95,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T22:00",
+    "temperatura": 11.4,
+    "humedad": 73,
+    "viento": 6.4
+  },
+  {
+    "id": 96,
+    "ciudad": "Bilbao",
+    "fecha": "2026-11-26T23:00",
+    "temperatura": 10.5,
+    "humedad": 73,
+    "viento": 3.6
+  },
+  {
+    "id": 97,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T00:00",
+    "temperatura": 12.9,
+    "humedad": 52,
+    "viento": 12.0
+  },
+  {
+    "id": 98,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T01:00",
+    "temperatura": 12.6,
+    "humedad": 54,
+    "viento": 13.7
+  },
+  {
+    "id": 99,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T02:00",
+    "temperatura": 12.1,
+    "humedad": 57,
+    "viento": 13.2
+  },
+  {
+    "id": 100,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T03:00",
+    "temperatura": 11.6,
+    "humedad": 59,
+    "viento": 11.7
+  },
+  {
+    "id": 101,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T04:00",
+    "temperatura": 11.1,
+    "humedad": 59,
+    "viento": 11.3
+  },
+  {
+    "id": 102,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T05:00",
+    "temperatura": 10.8,
+    "humedad": 60,
+    "viento": 10.5
+  },
+  {
+    "id": 103,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T06:00",
+    "temperatura": 10.5,
+    "humedad": 60,
+    "viento": 10.0
+  },
+  {
+    "id": 104,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T07:00",
+    "temperatura": 10.1,
+    "humedad": 60,
+    "viento": 10.7
+  },
+  {
+    "id": 105,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T08:00",
+    "temperatura": 10.0,
+    "humedad": 60,
+    "viento": 11.8
+  },
+  {
+    "id": 106,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T09:00",
+    "temperatura": 10.4,
+    "humedad": 59,
+    "viento": 11.7
+  },
+  {
+    "id": 107,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T10:00",
+    "temperatura": 12.6,
+    "humedad": 50,
+    "viento": 13.0
+  },
+  {
+    "id": 108,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T11:00",
+    "temperatura": 14.8,
+    "humedad": 45,
+    "viento": 13.0
+  },
+  {
+    "id": 109,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T12:00",
+    "temperatura": 16.8,
+    "humedad": 38,
+    "viento": 12.8
+  },
+  {
+    "id": 110,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T13:00",
+    "temperatura": 18.1,
+    "humedad": 35,
+    "viento": 11.9
+  },
+  {
+    "id": 111,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T14:00",
+    "temperatura": 18.6,
+    "humedad": 33,
+    "viento": 11.8
+  },
+  {
+    "id": 112,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T15:00",
+    "temperatura": 19.0,
+    "humedad": 33,
+    "viento": 12.4
+  },
+  {
+    "id": 113,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T16:00",
+    "temperatura": 19.1,
+    "humedad": 31,
+    "viento": 12.2
+  },
+  {
+    "id": 114,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T17:00",
+    "temperatura": 18.6,
+    "humedad": 31,
+    "viento": 11.3
+  },
+  {
+    "id": 115,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T18:00",
+    "temperatura": 17.0,
+    "humedad": 35,
+    "viento": 10.2
+  },
+  {
+    "id": 116,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T19:00",
+    "temperatura": 15.3,
+    "humedad": 39,
+    "viento": 10.0
+  },
+  {
+    "id": 117,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T20:00",
+    "temperatura": 14.0,
+    "humedad": 43,
+    "viento": 7.2
+  },
+  {
+    "id": 118,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T21:00",
+    "temperatura": 12.9,
+    "humedad": 48,
+    "viento": 6.6
+  },
+  {
+    "id": 119,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T22:00",
+    "temperatura": 11.9,
+    "humedad": 51,
+    "viento": 7.3
+  },
+  {
+    "id": 120,
+    "ciudad": "Valencia",
+    "fecha": "2026-11-26T23:00",
+    "temperatura": 11.4,
+    "humedad": 52,
+    "viento": 7.8
+  },
+  {
+    "id": 121,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T00:00",
+    "temperatura": 4.7,
+    "humedad": 94,
+    "viento": 7.3
+  },
+  {
+    "id": 122,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T01:00",
+    "temperatura": 4.7,
+    "humedad": 94,
+    "viento": 8.5
+  },
+  {
+    "id": 123,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T02:00",
+    "temperatura": 4.4,
+    "humedad": 94,
+    "viento": 6.3
+  },
+  {
+    "id": 124,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T03:00",
+    "temperatura": 4.1,
+    "humedad": 95,
+    "viento": 5.2
+  },
+  {
+    "id": 125,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T04:00",
+    "temperatura": 3.5,
+    "humedad": 95,
+    "viento": 4.6
+  },
+  {
+    "id": 126,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T05:00",
+    "temperatura": 3.0,
+    "humedad": 96,
+    "viento": 4.5
+  },
+  {
+    "id": 127,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T06:00",
+    "temperatura": 2.7,
+    "humedad": 97,
+    "viento": 4.2
+  },
+  {
+    "id": 128,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T07:00",
+    "temperatura": 2.2,
+    "humedad": 97,
+    "viento": 4.3
+  },
+  {
+    "id": 129,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T08:00",
+    "temperatura": 2.0,
+    "humedad": 97,
+    "viento": 3.9
+  },
+  {
+    "id": 130,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T09:00",
+    "temperatura": 2.1,
+    "humedad": 97,
+    "viento": 3.4
+  },
+  {
+    "id": 131,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T10:00",
+    "temperatura": 3.6,
+    "humedad": 95,
+    "viento": 4.6
+  },
+  {
+    "id": 132,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T11:00",
+    "temperatura": 5.2,
+    "humedad": 89,
+    "viento": 6.3
+  },
+  {
+    "id": 133,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T12:00",
+    "temperatura": 6.5,
+    "humedad": 83,
+    "viento": 7.2
+  },
+  {
+    "id": 134,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T13:00",
+    "temperatura": 7.3,
+    "humedad": 80,
+    "viento": 7.6
+  },
+  {
+    "id": 135,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T14:00",
+    "temperatura": 8.1,
+    "humedad": 77,
+    "viento": 8.0
+  },
+  {
+    "id": 136,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T15:00",
+    "temperatura": 8.4,
+    "humedad": 76,
+    "viento": 7.2
+  },
+  {
+    "id": 137,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T16:00",
+    "temperatura": 8.5,
+    "humedad": 75,
+    "viento": 7.6
+  },
+  {
+    "id": 138,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T17:00",
+    "temperatura": 8.4,
+    "humedad": 77,
+    "viento": 7.3
+  },
+  {
+    "id": 139,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T18:00",
+    "temperatura": 8.1,
+    "humedad": 82,
+    "viento": 5.2
+  },
+  {
+    "id": 140,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T19:00",
+    "temperatura": 7.5,
+    "humedad": 86,
+    "viento": 6.8
+  },
+  {
+    "id": 141,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T20:00",
+    "temperatura": 7.3,
+    "humedad": 88,
+    "viento": 6.1
+  },
+  {
+    "id": 142,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T21:00",
+    "temperatura": 7.1,
+    "humedad": 88,
+    "viento": 6.7
+  },
+  {
+    "id": 143,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T22:00",
+    "temperatura": 7.2,
+    "humedad": 89,
+    "viento": 5.4
+  },
+  {
+    "id": 144,
+    "ciudad": "Salamanca",
+    "fecha": "2026-11-26T23:00",
+    "temperatura": 7.1,
+    "humedad": 91,
+    "viento": 4.8
+  },
+  {
+    "id": 145,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T00:00",
+    "temperatura": 13.4,
+    "humedad": 83,
+    "viento": 6.8
+  },
+  {
+    "id": 146,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T01:00",
+    "temperatura": 12.7,
+    "humedad": 86,
+    "viento": 7.3
+  },
+  {
+    "id": 147,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T02:00",
+    "temperatura": 12.3,
+    "humedad": 87,
+    "viento": 7.6
+  },
+  {
+    "id": 148,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T03:00",
+    "temperatura": 12.0,
+    "humedad": 88,
+    "viento": 6.8
+  },
+  {
+    "id": 149,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T04:00",
+    "temperatura": 11.5,
+    "humedad": 89,
+    "viento": 5.7
+  },
+  {
+    "id": 150,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T05:00",
+    "temperatura": 11.3,
+    "humedad": 88,
+    "viento": 6.3
+  },
+  {
+    "id": 151,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T06:00",
+    "temperatura": 11.0,
+    "humedad": 88,
+    "viento": 5.4
+  },
+  {
+    "id": 152,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T07:00",
+    "temperatura": 10.7,
+    "humedad": 89,
+    "viento": 4.5
+  },
+  {
+    "id": 153,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T08:00",
+    "temperatura": 10.6,
+    "humedad": 89,
+    "viento": 4.1
+  },
+  {
+    "id": 154,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T09:00",
+    "temperatura": 10.6,
+    "humedad": 88,
+    "viento": 4.7
+  },
+  {
+    "id": 155,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T10:00",
+    "temperatura": 11.5,
+    "humedad": 84,
+    "viento": 6.9
+  },
+  {
+    "id": 156,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T11:00",
+    "temperatura": 12.6,
+    "humedad": 78,
+    "viento": 8.3
+  },
+  {
+    "id": 157,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T12:00",
+    "temperatura": 13.7,
+    "humedad": 74,
+    "viento": 8.3
+  },
+  {
+    "id": 158,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T13:00",
+    "temperatura": 15.0,
+    "humedad": 67,
+    "viento": 7.5
+  },
+  {
+    "id": 159,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T14:00",
+    "temperatura": 15.7,
+    "humedad": 65,
+    "viento": 8.0
+  },
+  {
+    "id": 160,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T15:00",
+    "temperatura": 16.2,
+    "humedad": 62,
+    "viento": 7.9
+  },
+  {
+    "id": 161,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T16:00",
+    "temperatura": 16.5,
+    "humedad": 60,
+    "viento": 7.1
+  },
+  {
+    "id": 162,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T17:00",
+    "temperatura": 16.4,
+    "humedad": 59,
+    "viento": 8.7
+  },
+  {
+    "id": 163,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T18:00",
+    "temperatura": 15.8,
+    "humedad": 62,
+    "viento": 9.1
+  },
+  {
+    "id": 164,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T19:00",
+    "temperatura": 14.8,
+    "humedad": 69,
+    "viento": 4.4
+  },
+  {
+    "id": 165,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T20:00",
+    "temperatura": 14.4,
+    "humedad": 74,
+    "viento": 2.0
+  },
+  {
+    "id": 166,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T21:00",
+    "temperatura": 14.2,
+    "humedad": 74,
+    "viento": 0.4
+  },
+  {
+    "id": 167,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T22:00",
+    "temperatura": 13.2,
+    "humedad": 81,
+    "viento": 3.1
+  },
+  {
+    "id": 168,
+    "ciudad": "Cadiz",
+    "fecha": "2026-11-26T23:00",
+    "temperatura": 11.2,
+    "humedad": 92,
+    "viento": 3.6
+  }
+]
