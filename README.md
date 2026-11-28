@@ -44,6 +44,12 @@ La construcción de la imagen ejecuta automáticamente el pipeline ETL, el entre
    docker run -d --name api-clima -p 8000:8000 --env-file .env api-clima:1.0
    ```
 
+   Los datos viven dentro del contenedor y se pierden al eliminarlo. Para conservarlos, añade un volumen al comando `docker run`:
+   ```bash
+   docker run -d --name api-clima -p 8000:8000 --env-file .env -v api-clima-data:/app/data api-clima:1.0
+   ```
+   El volumen también conserva el modelo: reconstruir la imagen no actualiza los datos ni el modelo de un volumen ya existente.
+
 * **Documentación interactiva (Swagger UI):** `http://127.0.0.1:8000/docs`
 * **Documentación alternativa (ReDoc):** `http://127.0.0.1:8000/redoc`
 
@@ -64,14 +70,14 @@ La construcción de la imagen ejecuta automáticamente el pipeline ETL, el entre
 
 **Predicción de confort:**
 ```bash
-curl -X POST "[http://127.0.0.1:8000/v1/predict](http://127.0.0.1:8000/v1/predict)" \
+curl -X POST "http://127.0.0.1:8000/v1/predict" \
   -H "Content-Type: application/json" \
   -d '{"temperatura": 24.5, "humedad": 45, "viento": 12}'
 ```
 
 **Crear un registro protegido:**
 ```bash
-curl -X POST "[http://127.0.0.1:8000/v1/registros](http://127.0.0.1:8000/v1/registros)" \
+curl -X POST "http://127.0.0.1:8000/v1/registros" \
   -H "Content-Type: application/json" \
   -H "X-API-Key: tu-clave-secreta" \
   -d '{"ciudad": "Madrid", "fecha": "2026-11-28T18:00", "temperatura": 19.5, "humedad": 50, "viento": 10}'
@@ -79,19 +85,32 @@ curl -X POST "[http://127.0.0.1:8000/v1/registros](http://127.0.0.1:8000/v1/regi
 
 ## Desarrollo Local (Sin Docker)
 
-1. **Instalar dependencias con `uv`:**
+Requiere Python 3.12 o superior y [`uv`](https://docs.astral.sh/uv/).
+
+1. **Instalar dependencias:**
    ```bash
    uv sync
    ```
 
-2. **Ejecutar pipelines de datos y entrenamiento:**
+2. **Configurar variables de entorno** (necesario para los endpoints protegidos y los tests):
+   ```bash
+   cp .env.example .env
+   ```
+   Edita `.env` y define tu clave en `API_KEY`.
+
+3. **Ejecutar los pipelines de datos y entrenamiento:**
    ```bash
    uv run python src/pipelines/etl_clima.py
    uv run python src/pipelines/entrenar.py
    ```
+   > El ETL sobrescribe `data/clima.json`, incluidos los registros creados o modificados desde la API.
 
-3. **Arrancar el servidor en modo desarrollo y lanzar los tests:**
+4. **Arrancar el servidor en modo desarrollo:**
    ```bash
    uv run uvicorn src.api.main:app --reload
+   ```
+
+5. **Lanzar los tests** (en otra terminal si el servidor sigue en marcha):
+   ```bash
    uv run pytest -v
    ```
