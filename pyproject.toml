@@ -1,7 +1,7 @@
 [project]
 name = "api-clima"
 version = "0.1.0"
-description = "Add your description here"
+description = "API REST modular desarrollada con FastAPI y Scikit-Learn para la gestión de registros meteorológicos históricos y la predicción de confort térmico al aire libre, tanto a partir de parámetros personalizados como mediante consulta en tiempo real a Open-Meteo."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
